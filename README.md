@@ -1,6 +1,16 @@
-# Daftar Skills Editing Video
+# Editing Video — Daftar Tools & Skills Open-Source
 
-Kumpulan repo/tools editing video open-source. Semua gratis, tinggal clone dari GitHub.
+Daftar terkurasi tools dan skills editing video open-source. Semua gratis, tinggal clone dari GitHub.
+
+## Isi
+
+- [Editor video](#editor-video)
+- [Potong & olah video pakai kode](#potong--olah-video-pakai-kode)
+- [Subtitle & transkrip otomatis](#subtitle--transkrip-otomatis)
+- [Audio](#audio)
+- [Kualitas video](#kualitas-video)
+- [Lainnya](#lainnya)
+- [Rekomendasi mulai](#rekomendasi-mulai)
 
 ## Editor video
 - **OpenCut** — editor video open-source, alternatif CapCut versi web/desktop
@@ -66,3 +76,7 @@ Kumpulan repo/tools editing video open-source. Semua gratis, tinggal clone dari 
 1. Baru mulai edit: **OpenCut** atau **Shotcut**
 2. Edit otomatis pakai AI/agent: **FFmpeg** + **Whisper** buat subtitle
 3. Konten TikTok/Reels: **editly** buat template + **Demucs** buat pisah vokal
+
+## Lisensi
+
+Daftar ini berlisensi [MIT](LICENSE). Setiap tool di atas tetap memakai lisensi aslinya masing-masing — cek repo-nya sebelum dipakai untuk keperluan komersial.
